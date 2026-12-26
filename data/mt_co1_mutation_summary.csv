@@ -1,0 +1,10 @@
+Accession,Codon Position,Reference Codon,Comparison Codon,Reference Amino Acid,Comparison Amino Acid,Classification
+PZ630908.1,375,GCC,GCT,A,A,Synonymous
+PZ630908.1,431,CTC,CTT,L,L,Synonymous
+PZ630907.1,353,CTG,CTA,L,L,Synonymous
+PZ630907.1,375,GCC,GCT,A,A,Synonymous
+PZ630906.1,163,AAT,AAC,N,N,Synonymous
+PZ630906.1,375,GCC,GCT,A,A,Synonymous
+PZ534560.1,270,TAC,TAT,Y,Y,Synonymous
+PZ534560.1,375,GCC,GCT,A,A,Synonymous
+PZ534560.1,451,AAC,AAT,N,N,Synonymous
