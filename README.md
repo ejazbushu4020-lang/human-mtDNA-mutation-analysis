@@ -94,10 +94,10 @@ The project generates:
 - "mt_co1_similarity_heatmap.png" — pairwise sequence similarity heatmap.
 - "mt_co1_nucleotide_variation_plot.png" — nucleotide variation plot.
 
-Project Structure
+## Project Structure
 
+```text
 human-mtDNA-mutation-analysis/
-│
 ├── data/
 │   ├── reference_sequence.gb
 │   ├── mt_co1_reference.fasta
@@ -105,12 +105,12 @@ human-mtDNA-mutation-analysis/
 │   ├── mt_co1_mutation_summary.csv
 │   ├── mt_co1_nucleotide_variation_summary.csv
 │   └── mt_co1_sequence_metadata.csv
-│
 ├── mtdna_analysis.py
 ├── requirements.txt
 ├── mt_co1_similarity_heatmap.png
 ├── mt_co1_nucleotide_variation_plot.png
 └── README.md
+```
 
 Conclusion
 
