@@ -5,19 +5,19 @@ Human Mitochondrial DNA (mtDNA) Mutation & Protein Translation Analysis
 "NCBI" (https://img.shields.io/badge/Data-NCBI-orange)
 "Project" (https://img.shields.io/badge/Field-Computational%20Biology-purple)
 
-About the Project
+## About the Project
 
 This project focuses on genetic variation in human mitochondrial DNA, specifically the MT-CO1 (COX1) gene. Using Python and publicly available sequence data from NCBI, I compared mitochondrial gene sequences, identified nucleotide differences, and examined whether these changes affected the encoded protein.
 
 I chose this project because I wanted to understand how changes in DNA relate to the proteins produced by our cells. Coming from a Zoology background, I had studied biological concepts mainly through textbooks and theoretical coursework. I wanted to gain practical experience working with real biological data and explore how programming can be applied to molecular biology.
 
-Biological Background
+## Biological Background
 
 Mitochondria are essential for cellular energy production and contain their own DNA. The MT-CO1 gene encodes cytochrome c oxidase subunit I, a component of Complex IV in the mitochondrial electron transport chain.
 
 Changes in DNA sequences can affect the codons that determine amino acids during protein translation. Some changes are synonymous, meaning the encoded amino acid remains the same, while others are nonsynonymous and result in an amino acid substitution.
 
-Data Source
+## Data Source
 
 Sequence data were retrieved from the NCBI Nucleotide database.
 
@@ -28,7 +28,7 @@ Sequence data were retrieved from the NCBI Nucleotide database.
 - Coding sequence length: 1,542 bp
 - Comparison sequences: Five additional human mitochondrial genome records
 
-Tools and Technologies
+## Tools and Technologies
 
 - Python 3
 - Biopython
@@ -38,7 +38,7 @@ Tools and Technologies
 - Seaborn
 - NCBI Nucleotide Database
 
-Analysis Performed
+## Analysis Performed
 
 1. Retrieved the human mitochondrial reference genome from NCBI.
 2. Extracted the MT-CO1 coding sequence.
@@ -52,7 +52,7 @@ Analysis Performed
 10. Created nucleotide variation summaries and visualisations.
 11. Retrieved available sequence metadata.
 
-Results
+## Results
 
 Reference Sequence Analysis
 
@@ -63,7 +63,7 @@ Guanine (G)| 250
 Cytosine (C)| 463
 GC content| 46.24%
 
-Nucleotide Variations
+## Nucleotide Variations
 
 Six unique variable positions were identified across the five comparison sequences.
 
@@ -77,7 +77,7 @@ Position| Reference| Alternative
 
 The variation at position 1125 was observed in four of the five comparison records.
 
-Protein Translation
+## Protein Translation
 
 The reference MT-CO1 coding sequence translated into 513 amino acids followed by a terminal stop codon.
 
@@ -92,7 +92,7 @@ PZ630906.1| 99.87%
 PZ534560.1| 99.81%
 PZ547866.1| 100.00%
 
-Visualisations
+## Visualisations
 
 ### 1. Pairwise MT-CO1 Sequence Similarity
 
@@ -108,35 +108,34 @@ This chart shows the number of synonymous mutation observations at each codon po
 
 ![MT-CO1 Codon Changes](./mt_co1_codon_change_plot.png)
 
-#Project Structure
+## Project Structure
 
-text
-human-mtDNA-mutation-analysis/
-├── data/
-│   ├── reference_sequence.gb
-│   ├── mt_co1_reference.fasta
-│   ├── mt_co1_comparison_sequences.fasta
-│   ├── mt_co1_mutation_summary.csv
-│   ├── mt_co1_nucleotide_variation_summary.csv
-│   ├── mt_co1_sequence_metadata.csv
-│   └── .gitkeep
-├── mtdna_analysis.py
-├── requirements.txt
-├── mt_co1_similarity_heatmap.png
-├── mt_co1_nucleotide_variation_plot.png
-└── README.md
+    human-mtDNA-mutation-analysis/
+    ├── data/
+    │   ├── reference_sequence.gb
+    │   ├── mt_co1_reference.fasta
+    │   ├── mt_co1_comparison_sequences.fasta
+    │   ├── mt_co1_mutation_summary.csv
+    │   ├── mt_co1_nucleotide_variation_summary.csv
+    │   ├── mt_co1_sequence_metadata.csv
+    │   └── .gitkeep
+    ├── mtdna_analysis.py
+    ├── requirements.txt
+    ├── mt_co1_similarity_heatmap.png
+    ├── mt_co1_nucleotide_variation_plot.png
+    └── README.md
 
-Conclusion
+## Conclusion
 
 The analysis identified six unique nucleotide variation positions in the selected MT-CO1 sequences. Although nucleotide differences were present, none resulted in changes to the encoded amino acid sequence. All identified codon changes were synonymous, and the comparison protein sequences remained identical to the reference.
 
 This work gave me practical experience in retrieving biological sequence data, analysing DNA variations, translating coding sequences, and comparing proteins using Python.
 
-Limitations
+## Limitations
 
 The analysis was based on only five comparison sequences, so the findings cannot be generalised to the wider human population. Synonymous changes are not necessarily biologically neutral, and this analysis does not establish whether any identified variation affects mitochondrial function or is associated with disease.
 
-Future Work
+## Future Work
 
 The analysis could be extended using a larger collection of mitochondrial sequences, additional mitochondrial genes, and further investigation into the functional significance of genetic variations.
 
