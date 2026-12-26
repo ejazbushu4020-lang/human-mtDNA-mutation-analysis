@@ -1,5 +1,10 @@
 Human Mitochondrial DNA (mtDNA) Mutation & Protein Translation Analysis
 
+"Python" (https://img.shields.io/badge/Python-3-blue?logo=python)
+"Biopython" (https://img.shields.io/badge/Biopython-Bioinformatics-green)
+"NCBI" (https://img.shields.io/badge/Data-NCBI-orange)
+"Project" (https://img.shields.io/badge/Field-Computational%20Biology-purple)
+
 About the Project
 
 This project focuses on genetic variation in human mitochondrial DNA, specifically the MT-CO1 (COX1) gene. Using Python and publicly available sequence data from NCBI, I compared mitochondrial gene sequences, identified nucleotide differences, and examined whether these changes affected the encoded protein.
@@ -17,7 +22,7 @@ Data Source
 Sequence data were retrieved from the NCBI Nucleotide database.
 
 - Organism: Homo sapiens
-- Reference accession: "NC_012920.1"
+- Reference accession: NC_012920.1
 - Reference mitochondrial genome length: 16,569 bp
 - Gene analysed: MT-CO1 (COX1)
 - Coding sequence length: 1,542 bp
@@ -35,17 +40,17 @@ Tools and Technologies
 
 Analysis Performed
 
-- Retrieved the human mitochondrial reference genome from NCBI.
-- Extracted the MT-CO1 coding sequence.
-- Calculated gene length and GC content.
-- Retrieved and compared five additional human mitochondrial sequences.
-- Identified nucleotide differences between the sequences.
-- Translated DNA sequences using the vertebrate mitochondrial genetic code (NCBI translation table 2).
-- Classified codon changes as synonymous or nonsynonymous.
-- Calculated sequence similarity.
-- Generated a pairwise similarity matrix and heatmap.
-- Created nucleotide variation summaries and visualisations.
-- Retrieved available sequence metadata.
+1. Retrieved the human mitochondrial reference genome from NCBI.
+2. Extracted the MT-CO1 coding sequence.
+3. Calculated gene length and GC content.
+4. Retrieved and compared five additional human mitochondrial sequences.
+5. Identified nucleotide differences between the sequences.
+6. Translated DNA sequences using the vertebrate mitochondrial genetic code (NCBI translation table 2).
+7. Classified codon changes as synonymous or nonsynonymous.
+8. Calculated sequence similarity.
+9. Generated a pairwise similarity matrix and heatmap.
+10. Created nucleotide variation summaries and visualisations.
+11. Retrieved available sequence metadata.
 
 Results
 
@@ -89,14 +94,20 @@ PZ547866.1| 100.00%
 
 Visualisations
 
-The project generates:
+1. Pairwise MT-CO1 Sequence Similarity
 
-- "mt_co1_similarity_heatmap.png" — pairwise sequence similarity heatmap.
-- "mt_co1_nucleotide_variation_plot.png" — nucleotide variation plot.
+The heatmap illustrates pairwise similarity between the reference sequence and the five comparison sequences.
 
-## Project Structure
+"MT-CO1 Sequence Similarity Heatmap" (mt_co1_similarity_heatmap.png)
 
-```text
+2. Nucleotide Variation
+
+This plot visualises nucleotide variation identified across the comparison sequences.
+
+"MT-CO1 Nucleotide Variation Plot" (mt_co1_nucleotide_variation_plot.png)
+
+Project Structure
+
 human-mtDNA-mutation-analysis/
 ├── data/
 │   ├── reference_sequence.gb
@@ -104,13 +115,13 @@ human-mtDNA-mutation-analysis/
 │   ├── mt_co1_comparison_sequences.fasta
 │   ├── mt_co1_mutation_summary.csv
 │   ├── mt_co1_nucleotide_variation_summary.csv
-│   └── mt_co1_sequence_metadata.csv
+│   ├── mt_co1_sequence_metadata.csv
+│   └── .gitkeep
 ├── mtdna_analysis.py
 ├── requirements.txt
 ├── mt_co1_similarity_heatmap.png
 ├── mt_co1_nucleotide_variation_plot.png
 └── README.md
-```
 
 Conclusion
 
