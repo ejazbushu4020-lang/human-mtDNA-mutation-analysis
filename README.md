@@ -102,6 +102,12 @@ Visualisations
 
 ![MT-CO1 Nucleotide Variation](./mt_co1_nucleotide_variation_plot.png)
 
+### 3. Synonymous Codon Changes
+
+This chart shows the number of synonymous mutation observations at each codon position across the comparison sequences.
+
+![MT-CO1 Codon Changes](./mt_co1_codon_change_plot.png)
+
 #Project Structure
 
 text
