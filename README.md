@@ -94,17 +94,13 @@ PZ547866.1| 100.00%
 
 Visualisations
 
-1. Pairwise MT-CO1 Sequence Similarity
+### 1. Pairwise MT-CO1 Sequence Similarity
 
-The heatmap illustrates pairwise similarity between the reference sequence and the five comparison sequences.
+![MT-CO1 Similarity Heatmap](./mt_co1_similarity_heatmap.png)
 
-"MT-CO1 Sequence Similarity Heatmap" (mt_co1_similarity_heatmap.png)
+### 2. Nucleotide Variation
 
-2. Nucleotide Variation
-
-This plot visualises nucleotide variation identified across the comparison sequences.
-
-"MT-CO1 Nucleotide Variation Plot" (mt_co1_nucleotide_variation_plot.png)
+![MT-CO1 Nucleotide Variation](./mt_co1_nucleotide_variation_plot.png)
 
 #Project Structure
 
