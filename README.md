@@ -106,8 +106,9 @@ This plot visualises nucleotide variation identified across the comparison seque
 
 "MT-CO1 Nucleotide Variation Plot" (mt_co1_nucleotide_variation_plot.png)
 
-Project Structure
+#Project Structure
 
+text
 human-mtDNA-mutation-analysis/
 ├── data/
 │   ├── reference_sequence.gb
